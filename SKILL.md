@@ -28,7 +28,7 @@ Read `modeler/SKILL.md` and follow it (paths there start in `modeler/`). It has 
 `claude_blender.py` loads the 611 models with short commands. Its text at the top is the full list. Write a file and run it with `~/.rbx/py my.py`:
 ```python
 import sys, os; sys.path.insert(0, os.path.expanduser('~/kit')); from claude_blender import *
-new_scene('evening'); place('forest')
+new_scene('evening'); place('forest')      # around a house: lawn()
 a = add('inox', 1.2, -1, turn=0); a.do('scared', 1, 60); a.face('shocked'); a.hold('katana')
 w = add('werewolf', 1, 5); w.do('roar', 1, 60)
 camera((1, (.4, -5.2, 1.2), (1.3, 1, 2.2)), (60, (.3, -5.8, 1.2), (1.3, 1, 2.5)), lens=30)
